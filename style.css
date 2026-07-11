@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.hero-button{
+    background-color: #191A23;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+ /* -- --------------- Heading & Subhading-1 --------------- -- */
+
+.subheading h1{
+    font-size: 40px;
+    color: #191A23;
+    background-color: #B9FF66;    
+}
+.subheading{
+   margin-top: 100px; 
+}
+    /* --------------- Services Block --------------- */
+.heading h3{
+    font-size: 30px;
+    color: #191A23;
+    background-color: #B9FF66;
+}
+.heading-1 h3{
+    font-size: 30px;
+    color: #191A23;
+    background-color:white;
+}
+.card-2{
+    /* font-size: 30px; */
+    color: #191A23;
+    background-color:#B9FF66;
+    height: 200px;
+    
+}
